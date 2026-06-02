@@ -1,14 +1,12 @@
-import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { Button, StyleSheet, Text } from 'react-native';
 import { PlaceholderCard } from '../components/PlaceholderCard';
 import { ScreenContainer } from '../components/ScreenContainer';
 import { theme } from '../constants/theme';
-import { AuthStackParamList, RootStackParamList } from '@/types/navigation';
 
-type Props = NativeStackScreenProps<AuthStackParamList, 'Login'> & {
+interface Props {
   onLogin: () => void;
   onGoSignup: () => void;
-};
+}
 
 export function LoginScreen({ onLogin, onGoSignup }: Props) {
   return (

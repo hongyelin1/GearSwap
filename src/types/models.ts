@@ -9,6 +9,12 @@ export interface GearListing {
   ownerName: string;
   location: string;
   imageUrl?: string;
+  condition?: string;
+  estimatedPrice?: string;
+  specs?: Record<string, string>;
+  includedItems?: string[];
+  lookingFor?: string[];
+  tradeFlexibility?: string[];
 }
 
 export interface Match {
